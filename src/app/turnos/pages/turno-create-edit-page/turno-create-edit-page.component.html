@@ -1,0 +1,43 @@
+<div class="container mt-5 col-lg-6 col-md-6 col-sm-12 col-xs-12">
+  <form [formGroup]="turnoForm" (ngSubmit)="onSubmit()">
+    <div class="mb-3">
+      <label for="cliente" class="form-label">Cliente</label>
+      <input type="text" class="form-control" id="cliente" formControlName="cliente" placeholder="Ingrese cliente">
+      <!--TODO: agregas los mensajes de valición correspondientes-->
+    </div>
+    <div class="mb-3">
+      <label for="servicio" class="form-label">Servicio</label>
+      <select class="form-select" id="servicio" formControlName="servicio">
+        <option disabled selected value="">Seleccionar un servicio</option>
+        <option *ngFor="let s of servicios" [value]="s">{{ s }}</option>
+      </select>
+      <!--TODO: agregas los mensajes de valición correspondientes-->
+    </div>
+    <div class="mb-3">
+      <label for="fecha" class="form-label">Fecha</label>
+      <input type="date" class="form-control" id="fecha" formControlName="fecha" placeholder="01/01/2012">
+      <!--TODO: agregas los mensajes de valición correspondientes-->
+    </div>
+    <div class="mb-3">
+      <label for="hora" class="form-label">Hora</label>
+      <input type="time" class="form-control" formControlName="hora"/>
+      <!--TODO: agregas los mensajes de valición correspondientes-->
+    </div>
+    <div class="mb-3">
+      <label for="observaciones" class="form-label">Observaciones</label>
+      <input type="text" class="form-control" formControlName="observaciones"/>
+      <!--TODO: agregas los mensajes de valición correspondientes-->
+    </div>
+    <br>
+    <hr>
+    <button type="button" class="btn btn-outline-primary" routerLink="/turnos">Cancelar</button>
+    <button type="submit" class="btn btn-primary ml-1">Guardar</button>
+  </form>
+  <!--  <pre>-->
+  <!--    <p>Estado del formulario:</p>-->
+  <!--    {{ turnoForm.value | json }}-->
+  <!--    <br>-->
+  <!--    <p>Estado del objeto:</p>-->
+  <!--    {{ turno | json }}-->
+  <!--  </pre>-->
+</div>

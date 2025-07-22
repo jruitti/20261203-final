@@ -1,0 +1,25 @@
+<table class="table">
+  <thead>
+  <tr>
+    <th scope="col">#</th>
+    <th scope="col">Cliente</th>
+    <th scope="col">Servicio</th>
+    <th scope="col">Fecha</th>
+    <th scope="col">Hora</th>
+    <th scope="col">Acciones</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr *ngFor="let turno of turnos">
+    <th scope="row">{{ turno.id }}</th>
+    <td>{{ turno.nombreCliente }}</td>
+    <td>{{ turno.servicio }}</td>
+    <td>{{ turno.fecha }}</td>
+    <td>{{ turno.hora }}</td>
+    <td>
+      <i class="fas fa-edit edit-icon" (click)="onEdit(turno)"></i>
+      <i class="fas fa-trash-alt ml-1 delete-icon" (click)="onDelete(turno)"></i>
+    </td>
+  </tr>
+  </tbody>
+</table>
