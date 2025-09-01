@@ -1,5 +1,5 @@
 export interface Turno {
-  id?: number;
+  id?: string;
   nombreCliente?: string;
   servicio?: string;
   fecha?: string; // formato ISO yyyy-MM-dd
